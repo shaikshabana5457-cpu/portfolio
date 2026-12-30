@@ -1,0 +1,7 @@
+# Simple Calculator
+a = int(input("1st number: "))
+b = int(input("2nd number: "))
+print("Add:", a+b)
+print("Sub:", a-b)
+print("Mul:", a*b)
+print("Div:", a/b)
